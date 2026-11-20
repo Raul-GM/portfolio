@@ -114,16 +114,17 @@ export const works = [
     kind: 'personal',
     client: null,
     series: null,
-    date: '2026-04-14',
-    summary: 'Proyecto personal: escenas de Mi vecino Totoro, con más películas en camino',
+    date: '2026-11-11',
+    dateStart: '2026-04-14',
+    summary: 'Proyecto personal: escenas de Totoro, La tumba de las luciérnagas y Porco Rosso',
     body: [
       'Este es un proyecto personal en el que trato de homenajear, en forma de fan art, a las películas de Studio Ghibli que tanto han marcado mi vida.',
-      'De momento hay dos ilustraciones de Mi vecino Totoro, y vienen en camino una de La tumba de las luciérnagas y otra de Porco Rosso. La serie tendrá más ilustraciones con el paso del tiempo.',
+      'De momento hay cuatro ilustraciones: dos de Mi vecino Totoro, una de La tumba de las luciérnagas y una de Porco Rosso. La serie tendrá más ilustraciones con el paso del tiempo.',
       'El estilo que he usado para estas ilustraciones es de lápices de colores digitales.'
     ],
     seo: {
       title: 'Fan art de Studio Ghibli | Ilustración - Raúl García',
-      description: 'Fan art de Studio Ghibli: dos ilustraciones de Mi vecino Totoro dentro de un proyecto personal en marcha.'
+      description: 'Fan art de Studio Ghibli: ilustraciones de Mi vecino Totoro, La tumba de las luciérnagas y Porco Rosso, proyecto personal.'
     },
     cover: 'portfolio/StudioGhibli/Totoro_2',
     blocks: [
@@ -139,6 +140,22 @@ export const works = [
         type: 'image',
         image: 'portfolio/StudioGhibli/Totoro',
         alt: 'Mei, una niña con coletas, duerme tumbada sobre la barriga de Totoro, que también duerme boca arriba en un claro del bosque, de noche, rodeados de luciérnagas verdes; la escena está enmarcada con bordes irregulares, como de papel rasgado.',
+        width: 1280,
+        height: 905,
+        altReviewed: true
+      },
+      {
+        type: 'image',
+        image: 'portfolio/StudioGhibli/Tumba_de_las_luciérnagas',
+        alt: 'Seita y Setsuko, los hermanos de La tumba de las luciérnagas, sonríen en la oscuridad de la noche: ella sostiene entre las manos la lata de caramelos, que brilla, rodeados de luciérnagas amarillas.',
+        width: 1280,
+        height: 1280,
+        altReviewed: true
+      },
+      {
+        type: 'image',
+        image: 'portfolio/StudioGhibli/Porco_Rosso',
+        alt: 'Porco Rosso, el piloto con cara de cerdo, asoma de la cabina de su avión rojo con gafas de aviador, bigote y un pañuelo blanco al viento, y levanta el pulgar sobre un cielo azul con nubes.',
         width: 1280,
         height: 905,
         altReviewed: true
