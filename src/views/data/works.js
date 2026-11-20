@@ -131,10 +131,10 @@ export const works = [
       {
         type: 'image',
         image: 'portfolio/StudioGhibli/Totoro_2',
-        alt: 'Los tres Totoros, grande, mediano y pequeño, sentados en una rama bajo la lluvia nocturna, cada uno resguardado con una hoja a modo de paraguas, entre el follaje oscuro del bosque.',
+        alt: 'Los tres Totoros, grande, mediano y pequeño, sentados en una rama de noche, cada uno con una hoja a modo de paraguas, entre el follaje oscuro del bosque.',
         width: 1280,
         height: 1280,
-        altReviewed: true
+        altReviewed: false
       },
       {
         type: 'image',
