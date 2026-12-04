@@ -25,3 +25,6 @@ pnpm-debug.log*
 # Material de trabajo con originales pesados (no se versiona)
 /inbox
 /originals
+
+# Posts de Instagram (ejemplos privados con tono y textos personales; no se versionan)
+/.claude/skills/instagram-post/references/
