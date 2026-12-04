@@ -214,7 +214,7 @@ export const works = [
     kind: 'commission',
     client: null,
     series: null,
-    date: '2025-04-25',
+    date: '2026-12-04',
     summary: 'Retratos de familias, amigos y mascotas a partir de tus fotos, para regalar o colgar',
     body: [
       'Serie de retratos por encargo de familias, parejas, amigos y mascotas. Para hacerlos necesito unas fotos de referencias y que me cuentes qué te gustaría ver, anécdotas, personalidad de las personas que aparecerán en la ilustración, gustos, etc. Cuanta más información mejor podré  reflejar la verdadera esencia de cada una.',
@@ -231,6 +231,14 @@ export const works = [
         type: 'image',
         image: 'portfolio/RetratosFamiliares/Clau',
         alt: 'Retrato de una mujer sonriente con el pelo recogido y sudadera azul, abrazando a dos perros: uno blanco con manchas canela y otro negro, sobre una mancha de acuarela verde.',
+        width: 1280,
+        height: 1810,
+        altReviewed: true
+      },
+      {
+        type: 'image',
+        image: 'portfolio/RetratosFamiliares/yayo_portfolio',
+        alt: 'Retrato en acuarela de un hombre mayor, calvo y con bigote blanco, que sonríe con ojos azules, chaqueta verde azulada y corbata oscura, con ramas de pino detrás y, arriba, un poema manuscrito escrito en 1989.',
         width: 1280,
         height: 1810,
         altReviewed: true
